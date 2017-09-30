@@ -36,3 +36,8 @@ fslib.purge_all(service_id)
 |------------|--------|------------------------|
 | service_id | String | ID of service          |
 | key        | String | Surrogate key to purge |
+
+#### Example
+```js
+fslib.purge_by_key('3xampl3s3rv1c3k3y', 'th3k3y')
+```
