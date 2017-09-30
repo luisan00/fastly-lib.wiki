@@ -57,6 +57,7 @@ fslib.purge_multiple('3xampl3s3rv1c3k3y', ['key_1', 'key_2', 'key_3'])
 ```
 
 ## .softpurge(url)
-[description]https://docs.fastly.com/api/purge#soft_purge
+https://docs.fastly.com/api/purge#soft_purge
 
 ## .softpurge_by_key(service_id, key)
+https://docs.fastly.com/api/purge#soft_purge_2e4d29085640127739f8467f27a5b549
