@@ -19,10 +19,12 @@ fslib.purge('https://example.com/path/to/image.jpg')
 # .purge_all(service_id)
 Purge everything from a service.
 
+### Parameters
 | Param      |  Type  | Description          |
 |------------|--------|----------------------|
 | service_id | String | ID of service        |
 
+### Example
 ```js
 ...
 fslib.purge_all(service_id)
