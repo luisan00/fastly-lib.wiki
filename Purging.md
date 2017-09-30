@@ -54,3 +54,6 @@ fslib.purge_by_key('3xampl3s3rv1c3k3y', 'th3k3y')
 ```js
 fslib.purge_multiple('3xampl3s3rv1c3k3y', ['key_1', 'key_2', 'key_3'])
 ...
+```
+
+## .softpurge(url)
