@@ -30,7 +30,8 @@ Purge everything from a service.
 fslib.purge_all(service_id)
 // use then() and catch()
 ```
-## purge_by_key(service_id, key)
+
+## .purge_by_key(service_id, key)
 #### Parameters
 | Param      |  Type  | Description            |
 |------------|--------|------------------------|
@@ -40,4 +41,16 @@ fslib.purge_all(service_id)
 #### Example
 ```js
 fslib.purge_by_key('3xampl3s3rv1c3k3y', 'th3k3y')
+...
 ```
+
+## .purge_multiple(service_id, keys)
+#### Parameters
+| Param      |  Type  | Description            |
+|------------|--------|------------------------|
+| service_id | String | ID of service          |
+| keys       | Array  | Array of keys(string)  |
+#### Example
+```js
+fslib.purge_multiple('3xampl3s3rv1c3k3y', ['key_1', 'key_2', 'key_3'])
+...
