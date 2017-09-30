@@ -1,13 +1,13 @@
-# .purge(url)
+## .purge(url)
 As we can see in the Fastly's documentation;
 > Instant Purging removes content from Fastly immediately so it can be refreshed from your origin servers.` 
-### Parameters
+#### Parameters
 
 | Param |  Type  | Description          |
 |-------|--------|----------------------|
 | url   | String | Full path of the URL |
 
-### Example
+#### Example
 ```js
 const Fastly = require("fastly-lib");
 const fslib = new Fastly("your_api_key");
@@ -16,18 +16,23 @@ fslib.purge('https://example.com/path/to/image.jpg')
 // use .then() and catch() to capture the response or error.
 ...
 ```
-# .purge_all(service_id)
+## .purge_all(service_id)
 Purge everything from a service.
 
-### Parameters
+#### Parameters
 | Param      |  Type  | Description          |
 |------------|--------|----------------------|
 | service_id | String | ID of service        |
 
-### Example
+#### Example
 ```js
 ...
 fslib.purge_all(service_id)
 // use then() and catch()
 ```
-
+## purge_by_key(service_id, key)
+#### Parameters
+| Param      |  Type  | Description            |
+|------------|--------|------------------------|
+| service_id | String | ID of service          |
+| key        | String | Surrogate key to purge |
