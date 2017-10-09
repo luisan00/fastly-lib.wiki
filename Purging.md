@@ -69,7 +69,12 @@ fslib.softpurge('example.com/path/image.jpg')
 
 ## .softpurge_by_key(service_id, key)
 #### Parameters
-| Param | Type | Description |
-|-------|------|-------------|
-| service_id | String |  |
-| key | String | |
+| Param      | Type   | Description            |
+|------------|--------|------------------------|
+| service_id | String | ID of service          |
+| key        | String | Surrogate key to purge |
+#### Example
+```js
+fslib.softpurge_by_key('3xampl3s3rv1c3k3y', 'th3k3y')
+...
+```
