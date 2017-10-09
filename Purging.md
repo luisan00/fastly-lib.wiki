@@ -58,6 +58,15 @@ fslib.purge_multiple('3xampl3s3rv1c3k3y', ['key_1', 'key_2', 'key_3'])
 
 ## .softpurge(url)
 https://docs.fastly.com/api/purge#soft_purge
+#### Parameters
+| Param | Type | Description |
+|-------|------|-------------|
+| url | String | Full path of the URL |
+```js
+fslib.softpurge('example.com/path/image.jpg')
+    ...
+    ...
+```
 
 ## .softpurge_by_key(service_id, key)
 https://docs.fastly.com/api/purge#soft_purge_2e4d29085640127739f8467f27a5b549
