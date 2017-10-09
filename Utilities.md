@@ -1,5 +1,5 @@
 ## .content(url)
-This will return which version of a URL is cached on each edge server.
+Return which version of a URL is cached on each edge server.
 #### Parameters
 | Param | Type   | Description                       |
 |-------|--------|-----------------------------------|
@@ -11,7 +11,7 @@ fslib.content('https://example.com/path/to/resource.jpg')
     .catch() // --> error.
 ```
 ## .datacenters()
-This will return a list of datacenters.
+Return a list of datacenters.
 #### Example
 ```js
 fslib.datacenters()
@@ -24,3 +24,10 @@ fslib.docs()
     ...
 ```
 ## .public_ip_list()
+Return the list of public IP addresses for the Fastly network
+#### Example
+```js
+fslib.public_ip_list()
+    .then(res => console.log(res))
+    .catch(err => /* do something in case of error*/ )
+```
