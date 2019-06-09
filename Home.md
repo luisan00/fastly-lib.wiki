@@ -7,7 +7,9 @@ npm install fastly-lib --save
 ```
 
 ### Requirements
-Node.js >= v4.8.4
+- Node.js
+
+Tested on versions 8, 10 and 12
 
 ### Usage
 **fastly-lib** exposes a list of methods listed in the Fastly's documentation, for example if we want to access to the [content method](https://docs.fastly.com/api/tools#content)
